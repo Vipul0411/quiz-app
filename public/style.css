@@ -1,0 +1,66 @@
+:root {
+    --bg: #0f172a;
+    --card: #111827;
+    --text: #e5e7eb;
+    --muted: #9ca3af;
+    --accent: #60a5fa;
+    --accent-2: #34d399;
+    --danger: #f87171;
+    --border: #1f2937;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji';
+    background: linear-gradient(180deg, #0b1022, var(--bg));
+    color: var(--text);
+  }
+  .container { max-width: 880px; margin: 0 auto; padding: 16px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  h1 { margin: 8px 0 4px 0; font-size: 28px; }
+  .controls { display: flex; align-items: center; gap: 16px; }
+  .controls input { width: 72px; padding: 6px 8px; border-radius: 10px; border: 1px solid var(--border); background: #0b1220; color: var(--text); }
+  button {
+    background: var(--accent);
+    border: none;
+    color: #081223;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(96,165,250,.25);
+  }
+  button:hover { filter: brightness(1.05); }
+  button.secondary { background: #243b55; color: #dbeafe; }
+  .card {
+    background: linear-gradient(180deg, #0e152b, var(--card));
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.35);
+  }
+  .hidden { display: none; }
+  .q-title { font-size: 18px; font-weight: 700; margin: 6px 0 10px; }
+  .q-item {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px;
+    margin: 10px 0;
+  }
+  .options { display: grid; gap: 8px; margin-top: 8px; }
+  .option {
+    display: flex; align-items: center; gap: 8px;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #0b1220;
+    cursor: pointer;
+  }
+  .option input { margin: 0; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; }
+  .badge.ok { background: #052e1a; color: var(--accent-2); border: 1px solid rgba(52,211,153,.3); }
+  .badge.no { background: #2b0d0d; color: var(--danger); border: 1px solid rgba(248,113,113,.3); }
+  .result-grid { display: grid; gap: 10px; }
+  .muted { color: var(--muted); }
+  hr { border: none; border-top: 1px solid var(--border); margin: 12px 0; }
+  
